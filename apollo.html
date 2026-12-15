@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apollo Coffee</title>
+<meta name="claude:search" content="Single-page website for Apollo, a coffee shop in Penang. Visitors see a hero with an illustrated coffee cup, a menu of latte, americano, mocha and chocolate, an about section, opening hours and location. Warm espresso-brown and cream design like a café landing page.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff8ef,#1b120d);--ink:light-dark(#2a1a12,#f6ebdd);--br:#3b2418;--cr:#f3dfc4;--ac:#e0702f;--mut:light-dark(#6b5546,#c9b3a0);--card:light-dark(#fff,#26190f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.05;margin:0 0 .5em}h2{font-size:clamp(32px,5vw,46px)}
+.w{max-width:1240px;margin:auto;padding:0 20px}section{padding:80px 0}a{color:inherit}
+.btn{display:inline-block;background:var(--ac);color:#fff;padding:13px 26px;border-radius:40px;text-decoration:none;font-weight:600}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>nav{position:sticky;top:0;z-index:9;background:var(--br);color:var(--cr)}nav .w{display:flex;justify-content:space-between;align-items:center;height:64px;gap:16px}nav b{font:700 24px Fraunces,serif}nav div{display:flex;gap:20px;flex-wrap:wrap}nav div a{text-decoration:none}@media(max-width:560px){nav div a:not(:first-child){display:none}}</style>
+<nav><div class="w"><b>Apollo</b><div><a href="#menu">Menu</a><a href="#about">About</a><a href="#visit">Visit</a></div></div></nav>
+
+<style>.hero{background:var(--br);color:var(--cr);padding:40px 0 80px}.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}.hero h1{font-size:clamp(44px,7vw,80px);color:#fff}.hero p{font-size:18px;max-width:30em;opacity:.9}.hero svg{width:100%;max-width:480px;justify-self:center}.steam{animation:rise 3s ease-in-out infinite}.steam:nth-child(2){animation-delay:1s}.steam:nth-child(3){animation-delay:2s}@keyframes rise{0%{opacity:0;transform:translateY(10px)}50%{opacity:.8}100%{opacity:0;transform:translateY(-20px)}}@media(max-width:760px){.hero .w{grid-template-columns:1fr}}</style>
+<header class="hero"><div class="w">
+<div><p style="color:var(--ac);font-weight:600;margin:0 0 12px">Penang, Malaysia</p><h1>Coffee that lifts the whole day.</h1><p>Apollo is a small neighbourhood café brewing honest espresso and rich chocolate, made fresh for every cup.</p><a class="btn" href="#menu">See the menu</a></div>
+<svg viewBox="0 0 400 360" aria-label="Steaming coffee cup">
+<circle cx="200" cy="200" r="150" fill="#4e3022"/>
+<path class="steam" d="M160 110c-15-20 15-30 0-55" stroke="#f3dfc4" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path class="steam" d="M200 105c-15-20 15-30 0-55" stroke="#f3dfc4" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path class="steam" d="M240 110c-15-20 15-30 0-55" stroke="#f3dfc4" stroke-width="7" fill="none" stroke-linecap="round"/>
+<ellipse cx="200" cy="300" rx="140" ry="22" fill="#f3dfc4"/>
+<path d="M95 150h210l-20 135a20 20 0 0 1-20 17H135a20 20 0 0 1-20-17z" fill="#fff8ef"/>
+<path d="M300 175c45 0 45 70 0 70" stroke="#fff8ef" stroke-width="16" fill="none"/>
+<ellipse cx="200" cy="150" rx="105" ry="18" fill="#7a4a2e"/>
+<path d="M200 140c-14-8-30 4-14 14 8 5 14 2 14 2s6 3 14-2c16-10 0-22-14-14z" fill="#f3dfc4"/>
+<text x="200" y="235" text-anchor="middle" font-family="Fraunces,serif" font-size="34" font-weight="700" fill="#3b2418">Apollo</text>
+</svg></div></header>
+
+<style>#menu .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}.it{background:var(--card);border-radius:20px;padding:24px;box-shadow:0 6px 24px #3b241815}.it .c{height:110px;border-radius:14px;display:grid;place-items:center;margin-bottom:16px}.it h3{font-size:26px}.it p{color:var(--mut);margin:0 0 14px}.it b{color:var(--ac);font-size:20px}.note{font-size:13px;color:var(--mut);margin-top:16px}</style>
+<section id="menu"><div class="w"><h2>Our menu</h2><p style="color:var(--mut);margin-bottom:32px">Four drinks, done properly. Served hot or iced.</p><div class="g" id="g"></div><p class="note">Prices shown are sample prices, update before launch.</p></div></section>
+
+<style>#about{background:var(--cr);color:#2a1a12}#about .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:40px;align-items:center}#about p{font-size:17px;max-width:36em}.st{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;text-align:center}.st div{background:#fff8ef;border-radius:16px;padding:20px 8px}.st b{display:block;font:700 34px Fraunces,serif;color:var(--ac)}</style>
+<section id="about"><div class="w"><div><h2>Brewed in Penang</h2><p>Apollo started with one idea: good coffee should feel easy. We pull every shot by hand, steam fresh milk to order, and melt real chocolate for our mocha and hot chocolate. Pull up a chair, stay a while.</p></div>
+<div class="st"><div><b>4</b>signature drinks</div><div><b>Hot</b>or iced</div><div><b>Fresh</b>made to order</div></div></div></section>
+
+<style>#visit .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}.box{background:var(--card);border-radius:20px;padding:28px;box-shadow:0 6px 24px #3b241815}.box h3{font-size:24px}.row{display:flex;justify-content:space-between;border-bottom:1px solid #8884;padding:8px 0}</style>
+<section id="visit"><div class="w">
+<div class="box"><h3>Opening hours</h3><div class="row"><span>Mon – Fri</span><span>8am – 8pm</span></div><div class="row"><span>Sat – Sun</span><span>9am – 10pm</span></div><p class="note">Sample hours, update before launch.</p></div>
+<div class="box"><h3>Find us</h3><p>Apollo Coffee<br>George Town, Penang, Malaysia</p><a class="btn" href="https://www.google.com/maps/search/Apollo+Coffee+Penang">Open in Google Maps</a></div>
+<div class="box"><h3>Say hello</h3><p>Follow us for new drinks and weekend specials.</p><p><b>Instagram:</b> @apollocoffee.pg</p><p class="note">Sample handle, replace with yours.</p></div>
+</div></section>
+
+<style>footer{background:var(--br);color:var(--cr);padding:32px 0;text-align:center}</style>
+<footer><div class="w"><b style="font:700 24px Fraunces,serif">Apollo</b><p style="margin:6px 0 0;opacity:.8">© 2026 Apollo Coffee · Penang, Malaysia</p></div></footer>
+
+<script>{
+const d=[["Latte","Smooth espresso with silky steamed milk and a light layer of foam.","RM 11","#c89b6d","#fff"],["Americano","Double espresso lengthened with hot water. Bold and clean.","RM 9","#3b2418","#f3dfc4"],["Mocha","Espresso, melted chocolate and steamed milk, finished with cocoa.","RM 13","#6b3a24","#fff"],["Chocolate","Rich hot chocolate made with real cocoa. No coffee, all comfort.","RM 12","#4a2a1c","#f3dfc4"]];
+document.getElementById('g').innerHTML=d.map(([n,t,p,c,f])=>`<div class="it"><div class="c" style="background:${c}"><svg width="70" height="70" viewBox="0 0 70 70"><path d="M12 22h40l-5 36a6 6 0 0 1-6 5H23a6 6 0 0 1-6-5z" fill="${f}"/><path d="M51 30c12 0 12 18 0 18" stroke="${f}" stroke-width="5" fill="none"/></svg></div><h3>${n}</h3><p>${t}</p><b>${p}</b></div>`).join('');
+}</script>
+</body></html>

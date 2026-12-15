@@ -26,7 +26,7 @@ ROOT = Path(__file__).parent
 # ======================= SETTINGS (edit me) =======================
 
 SITE = {
-    "url": "https://www.apollocoffee.my",  # your real domain, no trailing slash
+    "url": "https://freezerdg.github.io/Apollo-Coffee/",  # your real domain, no trailing slash
     "name": "Apollo",
     "full_name": "Apollo Coffee",
     "tagline": "Small-batch coffee, made fresh in Penang.",
